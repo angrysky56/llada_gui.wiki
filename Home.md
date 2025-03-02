@@ -1,6 +1,9 @@
 Welcome to the llada_gui wiki!
 ![image](https://github.com/user-attachments/assets/6a7ad65b-6bf9-4e90-b218-f9a3eb04c994)
-You've touched on a great point about leveraging existing diffusion model optimizations for LLaDA. Since LLaDA represents an alternative approach to language modeling through diffusion, many techniques from image diffusion models could potentially be adapted:
+
+Leveraging existing diffusion model optimizations for LLaDA:
+
+Since LLaDA represents an alternative approach to language modeling through diffusion, many techniques from image diffusion models could potentially be adapted:
 
 ### Potential Optimizations for LLaDA
 
@@ -63,5 +66,3 @@ For a practical implementation roadmap, I would suggest:
 3. Investigate consistency model training, which would provide the most dramatic speedup but requires additional training resources
 
 The authors also mention that LLaDA currently can't leverage KV cache techniques, but developing an equivalent optimization for diffusion language models would be a significant contribution to this emerging field.
-
-Would you like me to elaborate on any particular optimization from this list? Or perhaps develop a prototype implementation approach for one of them?
